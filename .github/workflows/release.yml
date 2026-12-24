@@ -231,7 +231,7 @@ jobs:
 
   anexar:
     if: github.event_name == 'release'
-    needs: [windows, linux, cli]
+    needs: [windows, linux, cli, macos]
     runs-on: ubuntu-24.04
     permissions:
       contents: write
